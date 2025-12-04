@@ -1171,28 +1171,3 @@ ln(1 + r) ≈ r - r²/2 + r³/3 - ...
 2. Wilder, J. W. (1978). *New Concepts in Technical Trading Systems*. Trend Research.
 3. Lane, G. (1984). "Lane's Stochastics." *Technical Analysis of Stocks and Commodities*, 2(3).
 
----
-
-## License & Disclaimer
-
-**Educational Purpose:** This project is for educational and research purposes only.
-
-**Not Financial Advice:** This is not investment advice. Past performance does not guarantee future results.
-
-**Risk Warning:** Trading stocks involves significant risk of loss. Only trade with capital you can afford to lose.
-
-**No Warranty:** The code is provided "as is" without warranty of any kind.
-
----
-
-## Contact & Contributing
-
-For questions, suggestions, or contributions, please refer to the notebook's metadata or repository information.
-
-**Version:** 1.0  
-**Last Updated:** November 27, 2025  
-**Author:** [Your Name/Username]
-
----
-
-*This README provides comprehensive documentation of the quantitative trading strategy, technical indicators, portfolio optimization methodology, and performance analytics contained in the Jupyter notebook.*
